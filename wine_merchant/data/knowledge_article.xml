@@ -79,7 +79,7 @@
         <li>Log meetings, calls, and emails directly in the CRM. Use the pipeline to<strong> track the progress of each lead</strong> (e.g., New → Qualified → Proposition → Won)</li>
         <li>Once your lead has shown interest, generate a <strong>quotation in the Sales App</strong> offering your different wines</li>
         <li>Add the products to the quotation and send it by email to your customer</li>
-        <li>Once your customer confirmed the quotation, you can transfor it into a sale order and...voila!</li>
+        <li>Once your customer confirmed the quotation, you can transform it into a sale order and...voila!</li>
         <li class="oe-nested"><br /></li>
     </ol>
     <div class="o_editor_banner user-select-none o_not_editable lh-1 d-flex align-items-center alert alert-success pb-0 pt-3">
@@ -129,7 +129,7 @@
     <p>Organize sparkling events in your shop!</p>
     <ol>
         <li>Open the Events App</li>
-        <li>Configure your next event. Wheter it's an oenology class, a wine tasting or a special event, configure the <strong>tickets, pricing, communication</strong> around it,...</li>
+        <li>Configure your next event. Whether it's an oenology class, a wine tasting or a special event, configure the <strong>tickets, pricing, communication</strong> around it,...</li>
         <li>Write an attracting <strong>description</strong></li>
         <li>Publish it on your website</li>
         <li>On your website, your customers will now be able to buy tickets for your different events and you will be able to manage the participants from the Events App</li>
@@ -179,7 +179,7 @@
             <p>Please note that because this module utilizes Odoo Studio and custom Python logic, installing it will increase your subscription cost based on the added lines of code.</p>
         </div>
     </div>
-    <div class="o-paragraph">&#xFEFF;<a href="https://apps.odoo.com/apps/modules/19.0/excise_management" class="btn btn-secondary">&#xFEFF;Excise Module&#xFEFF;</a>&#xFEFF;</div>
+    <div class="o-paragraph">&#xFEFF;<a href="https://apps.odoo.com/apps/modules/excise_management" class="btn btn-secondary">&#xFEFF;Excise Module&#xFEFF;</a>&#xFEFF;</div>
     <div class="o-paragraph"><br /></div>
     <h3>Deposit management</h3>
     <p>For beverage businesses handling returnable packaging like glass bottles or crates, the <b>Deposit Management Module</b> automates the financial and logistical tracking of these assets.</p>
@@ -197,7 +197,7 @@
             <p>Please note that because this module utilizes Odoo Studio and custom Python logic, installing it will increase your subscription cost based on the added lines of code.</p>
         </div>
     </div>
-    <div class="o-paragraph">&#xFEFF;<a href="https://apps.odoo.com/apps/modules/19.0/deposit_management" class="btn btn-secondary">&#xFEFF;Deposit Module&#xFEFF;</a>&#xFEFF;</div>
+    <div class="o-paragraph">&#xFEFF;<a href="https://apps.odoo.com/apps/modules/deposit_management" class="btn btn-secondary">&#xFEFF;Deposit Module&#xFEFF;</a>&#xFEFF;</div>
   </template>
   <record id="welcome_article" model="knowledge.article">
     <field name="name">Wine Shop</field>

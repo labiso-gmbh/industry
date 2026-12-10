@@ -78,22 +78,14 @@
 Otherwise, open the <strong>Sales App</strong> and create a new quote.
             </li>
             <li>Select the corresponding products or leverage a quotation template, the "Monthly VAT - Package" typically.</li>
-            <li>Send this quote by email so that you new customer confirm the mission and accept your fees.</li>
+            <li>Preview and send this quote so that your new customer can confirm the mission and accept your fees.</li>
+            <li>Alternatively to sending a quotation, request signature of one of your engagement letter templates.</li>
+            <ul>
+                <li>From the prospect form or the quotation, hit the Activity button from the chatter.</li>
+                <li>Trigger the Signature Request option and select the suitable engagement letter and send it for signature.</li>
+            </ul>
         </ul>
-        <div class="o_editor_banner user-select-none lh-1 d-flex align-items-center alert alert-info pb-0 pt-3 o-contenteditable-false" data-oe-role="status" role="status">
-            <i class="o_editor_banner_icon mb-3 fst-normal" data-oe-aria-label="Banner Info" aria-label="Banner Info">💡</i>
-            <div class="w-100 px-3 o_editor_banner_content o-contenteditable-true" contenteditable="true">
-                <p>You can preview the quote at this stage. This view is for your customer to confirm the mission. </p>
-            </div>
-        </div>
-        <p>Once confirmed, by your customer, the quote turns into a sales order, which creates the corresponding project and tasks in the projects (where you manage your workload).</p>
-        <div class="o_editor_banner user-select-none lh-1 d-flex align-items-center alert alert-info pb-0 pt-3 o-contenteditable-false" data-oe-role="status" role="status">
-            <i class="o_editor_banner_icon mb-3 fst-normal" data-oe-aria-label="Banner Info" aria-label="Banner Info">💡</i>
-            <div class="w-100 px-3 o_editor_banner_content o-contenteditable-true" contenteditable="true">
-                <p>You can as well submit a letter of mission to be digitally signed with the <strong>Sign app</strong>.
-                </p>
-            </div>
-        </div>
+        <p>Once the quotation is confirmed, the quote turns into a sales order, which creates the corresponding project and tasks in the projects (where you manage your workload).</p>
         <p>&#xFEFF;<a href="https://www.odoo.com/documentation/latest/applications/sales/sales.html" class="btn btn-secondary">&#xFEFF;🎓 Sales&#xFEFF;</a>&#xFEFF;</p>
         <p>
             <strong>Customer identity management</strong>
@@ -121,6 +113,28 @@ Otherwise, open the <strong>Sales App</strong> and create a new quote.
             </li>
         </ul>
         <p>&#xFEFF;<a href="https://www.odoo.com/documentation/latest/applications/essentials/contacts.html" class="btn btn-secondary">&#xFEFF;🎓 Contacts&#xFEFF;</a>&#xFEFF;</p>
+        <p>
+            <strong>Mandate management</strong>
+        </p>
+        <p>Handling government tax mandates (such as VAT or Corporate Income Tax) is critical to ensure you can act on your client's behalf. Odoo centralizes this operational tracking to avoid missed deadlines and client inertia.</p>
+        <ul>
+            <li>Open the <strong>Contacts App</strong> and reach your customer form.</li>
+            <li>Navigate to the Mandates tab to view all current mandates associated with this client.</li>
+            <li>To request a new mandate, click Add a line and select the mandate type.</li>
+            <li>Once the line is added, click the Send Request button at the end of the line to instantly send a template email instructing your client to log into its portal to digitally counter-sign the mandate.</li>
+        </ul>
+        <div class="o_editor_banner user-select-none o-contenteditable-false lh-1 d-flex align-items-center alert alert-success pb-0 pt-3 ps-3 pe-3" data-oe-role="status" role="status">
+            <i class="o_editor_banner_icon mb-3 fst-normal" data-oe-aria-label="Banner Success" aria-label="Banner Success">✅</i>
+            <div class="o_editor_banner_content o-contenteditable-true w-100 px-3" contenteditable="true">
+                <div class="o-paragraph">Take advantage of the activities to setup a reminder</div>
+            </div>
+        </div>
+        <div class="o_editor_banner user-select-none o-contenteditable-false lh-1 d-flex align-items-center alert alert-info pb-0 pt-3 ps-3 pe-3" data-oe-role="status" role="status">
+            <i class="o_editor_banner_icon mb-3 fst-normal" data-oe-aria-label="Banner Info" aria-label="Banner Info">💡</i>
+            <div class="o_editor_banner_content o-contenteditable-true w-100 px-3" contenteditable="true">
+                <div class="o-paragraph">When a client leaves your firm, don't forget to update their mandates to "Revoked" and follow the official termination process on the government portal to clear your liability!</div>
+            </div>
+        </div>
         <p>
             <strong>Setup the project</strong>
         </p>
@@ -242,7 +256,7 @@ Otherwise, open the <strong>Sales App</strong> and create a new quote.
             <strong>From the Timesheets App</strong>
         </p>
         <ul>
-            <li>Open the Timesheets App, add a line selecting the project and task you worked on, and inputing the time spent today.</li>
+            <li>Open the Timesheets App, add a line selecting the project and task you worked on, and inputting the time spent today.</li>
             <li>You can as well change view for the list view for example, and click the New button to report some time.</li>
         </ul>
         <p>
@@ -292,7 +306,7 @@ Otherwise, open the <strong>Sales App</strong> and create a new quote.
             </li>
             <li>
                     Confirm the invoice and send it to you customer for payment.<br/>
-                    Once payed, you know the drill to reconcile the payment.
+                    Once paid, you know the drill to reconcile the payment.
             </li>
         </ul>
         <div class="o_editor_banner user-select-none lh-1 d-flex align-items-center alert alert-info pb-0 pt-3 o-contenteditable-false" data-oe-role="status" role="status">
@@ -353,10 +367,21 @@ Otherwise, open the <strong>Sales App</strong> and create a new quote.
         <p>
             <br/>
         </p>
-        <h3>📊 Follow up on project profitability</h3>
-        <p>A crucial part of business is as well making sure it is profitable. Odoo helps you following up project profitability straight from your projects.</p>
+        <h3>📊 Follow up</h3>
+        <p>A crucial part of business is meeting deadlines and making sure to be is profitable. Odoo helps you following up both straight from your projects.</p>
+        <p>
+            <strong>Deadlines</strong>
+        </p>
         <ul>
-            <li>Open the Project App and click the Overview button from the top bar, so that you can easily reach the project details. From there, leverage the smart buttons to capture costs and more.</li>
+            <li>From the <strong>Project App</strong>, open All Tasks from the Tasks menu.</li>
+            <li>Switch to the graph view for visual insights.</li>
+            <li>Select the group by shortcuts available from the search bar to appreciate pending, late and done tasks with respect to different dimensions.</li>
+        </ul>
+        <p>
+            <strong>Profitability</strong>
+        </p>
+        <ul>
+            <li>Open the <strong>Project App</strong> and click the Overview button from the top bar, so that you can easily reach the project details. From there, leverage the smart buttons to capture costs and more.</li>
             <li>Still from a project top bar, expose the Margins to capture live where you stand on a project.</li>
         </ul>
         <div class="o_editor_banner user-select-none lh-1 d-flex align-items-center alert alert-success pb-0 pt-3 o-contenteditable-false" data-oe-role="status" role="status">
